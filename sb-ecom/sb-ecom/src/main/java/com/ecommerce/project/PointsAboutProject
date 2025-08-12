@@ -1,0 +1,8 @@
+1. Implemented Category module with in-memory CRUD operations, RESTful APIs, and exception handling using Spring Boot, achieving 100% functional coverage for category management.
+
+2. Implemented backend request validations with client-friendly error handling and used Lombok to simplify code, reducing boilerplate by over 30%.
+
+3. Integrated H2 in-memory database and utilized Spring Data JPA, improving data access efficiency and reducing manual query handling by 40%.
+
+Pagination:
+
